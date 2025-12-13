@@ -22,18 +22,20 @@ The project demonstrates clean separation between:
 ---
 
 ## 🧱 Project Structure
-Employee-Management-System 
-|
+
+```
+Employee-Management-System
 ├── bean
-│ └── Employee.java # Model class
+│   └── Employee.java        # Model class
 │
 ├── dao
-│ └── EmployeeDAO.java # DAO class (JDBC logic)
+│   └── EmployeeDAO.java     # DAO class (JDBC logic)
 │
 ├── test
-│ └── EmployeeTest.java # JUnit test cases
+│   └── EmployeeTest.java    # JUnit test cases
 │
 └── README.md
+```
 
 
 ---
